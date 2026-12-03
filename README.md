@@ -30,12 +30,20 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 ### Launch
 
 3. Click the "Open In Colab" badge above.
-4. Click "Copy to Drive" at the top. You now work in your own copy, and your settings are saved there.
+4. Click "Copy to Drive" at the top. You now work in your own copy.
 
 ### Setup
 
-5. In the Setup cell, replace `your_user`, `your_gpu_account` and `your_project` with your three values.
-6. Leave `MODEL` as `ocs90`, or change it to `cys90`.
+5. Click the key in the left bar of Colab. Add three secrets and switch on "Notebook access" for each:
+
+| Name | Value |
+| --- | --- |
+| `CLUSTER_USER` | your Arrhenius user name |
+| `ACCOUNT` | your GPU project account |
+| `ROOT` | your run folder, such as `/nobackup/proj/disk/your_project/defa-ptka` |
+
+   Secrets are stored in your Google account. They are not part of the notebook, and nobody else sees them.
+6. In the Setup cell, leave `MODEL` as `ocs90`, or change it to `cys90`.
 7. Run the cell with the play button or Shift+Enter. It prints the settings.
 
 ### Step 1: connect
