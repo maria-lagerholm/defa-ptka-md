@@ -11,7 +11,8 @@ Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniP
 
 | Path | What it holds |
 | --- | --- |
-| `defa_apo_md.ipynb` | every step as one cell: the cluster commands and the plots |
+| `defa_apo_md.ipynb` | every step as cells: the cluster commands, run on Arrhenius from the notebook, and the plots |
+| `known_hosts` | the public key of the Arrhenius login node |
 | `data` | the result tables of both models |
 | `scripts` | the Python helpers the steps call |
 
@@ -19,4 +20,6 @@ Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniP
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maria-lagerholm/defa-ptka-md/blob/main/defa_apo_md.ipynb)
 
-Run all cells. The cells of Steps 1 to 12 and 14 write shell scripts into `cluster`; run those on a cluster with a GPU after editing `cluster/settings.sh`. The cells of Steps 13 and 14b draw the figures into `figures`.
+Set `CLUSTER_USER`, `ACCOUNT` and `ROOT` in the Setup cell. Step 1 asks for the Arrhenius password and the verification code once and keeps one connection open. In Steps 2 to 12 and 14, one cell writes a shell script into `cluster` and the next cell runs it on Arrhenius. The Fetch cell copies the result tables into `data`. The cells of Steps 13 and 14b draw the figures into `figures`.
+
+Run the cells one at a time. The batch jobs of Steps 6 to 9 must finish before the next step starts; Step 10 shows the queue.
