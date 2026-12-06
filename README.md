@@ -47,7 +47,7 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 
 ### How the notebook is built
 
-Every cell does one task. The text above a cell says what it does. The text below it says what to expect. The first line of a cell says where it runs.
+Every cell does one task. The text above a cell says what it does. The text below it describes the result. The first line of a cell says where it runs.
 
 | First line | Where the cell runs |
 | --- | --- |
