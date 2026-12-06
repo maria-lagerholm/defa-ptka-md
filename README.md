@@ -83,7 +83,7 @@ Every cell does one task. The text above a cell says what it does. The text belo
 
 22. After Step 12b, run the two cells under "Fetch the tables". They copy the tables into `data`.
 23. Run the Step 13 cells. They draw the figures into `figures`.
-24. Run Step 14, then the cell "Fetch" once more, then Step 14b.
+24. Run Step 14 and then Step 14b. The cell 14.6 copies the cluster tables into `data`.
 
 ### The second model
 
