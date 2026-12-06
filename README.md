@@ -89,11 +89,3 @@ Every cell does one task. The text above a cell says what it does. The text belo
 
 25. Change `MODEL` in the Setup cell "Choose the model" to the other model.
 26. Run that cell and the next one, "Write the settings file". Do not run `connect()` again. Then repeat from Step 4.
-
-### If something fails
-
-| What you see | What to do |
-| --- | --- |
-| `connect()` stops with TIMEOUT | wrong password or code; run the cell again |
-| `Control socket connect ... No such file` | the connection has closed; run `connect()` again |
-| `UsageError: Cell magic %%cluster not found` | Colab has restarted; run the Setup cells and the cells of Step 1 again |
