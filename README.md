@@ -11,7 +11,7 @@ Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniP
 
 | Path | What it holds |
 | --- | --- |
-| `defa_apo_md.ipynb` | every step as cells: the cluster commands, run on Arrhenius from the notebook, and the plots |
+| `defa_apo_md.ipynb` | every step as cells with one task in each, namely the cluster commands, run on Arrhenius from the notebook, and the plots |
 | `known_hosts` | the public key of the Arrhenius login node |
 | `data` | the result tables of both models |
 | `scripts` | the Python helpers the steps call |
@@ -25,7 +25,7 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 ### Have ready
 
 1. Your phone with the app that gives the Arrhenius verification code.
-2. Three values: your Arrhenius user name, your GPU project account, and your project folder under `/nobackup/proj/disk/`.
+2. Three values, namely your Arrhenius user name, your GPU project account, and your project folder under `/nobackup/proj/disk/`.
 
 ### Launch
 
@@ -34,7 +34,7 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 
 ### Setup
 
-5. Click the key in the left bar of Colab. Add three secrets and switch on "Notebook access" for each:
+5. Click the key in the left bar of Colab. Add three secrets and switch on "Notebook access" for each.
 
 | Name | Value |
 | --- | --- |
@@ -43,44 +43,52 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 | `ROOT` | your run folder, such as `/nobackup/proj/disk/your_project/defa-ptka` |
 
    Secrets are stored in your Google account. They are not part of the notebook, and nobody else sees them.
-6. In the Setup cell, leave `MODEL` as `ocs90`, or change it to `cys90`.
-7. Run the cell with the play button or Shift+Enter. It prints the settings.
+6. Run the four Setup cells, one at a time, with the play button or Shift+Enter. In the cell "Choose the model", leave `MODEL` as `ocs90`, or change it to `cys90`. The last cell prints the settings.
 
-### Step 1: connect
+### How the notebook is built
 
-8. Run the first cell of Step 1. It only defines the connection.
-9. Run the cell `connect()`.
-10. Type your Arrhenius password in the box and press Enter. The password is not stored in the notebook.
-11. Type the verification code from your phone and press Enter.
-12. The cell prints the name of the login node. You are connected, and no more passwords are asked in this session.
-13. Run the next cell. It defines `run_step` and `fetch`.
+Every cell does one task. The text above a cell says what it does. The text below it says what to expect. The first line of a cell says where it runs.
 
-### Steps 2 to 12: run on Arrhenius
+| First line | Where the cell runs |
+| --- | --- |
+| `%%cluster` | on the login node of Arrhenius, in the run folder |
+| `%%gpu` | on a GPU node of Arrhenius, in the run folder, with GROMACS loaded |
+| anything else | in Colab |
 
-14. Go down the notebook one step at a time. Each step has two cells. Run the first; it writes the script. Run the second; it sends the script to Arrhenius and shows the output.
-15. Compare the output with the line of text under the cell. That line says what to expect.
-16. A cell with `gpu=True` waits for a free GPU node. It keeps spinning until the node is free.
-17. Steps 6, 7, 8 and 9 submit a job and return at once. Run the Step 10 cell to see the queue. Go on only when the job has left the queue.
-18. After the Step 7 job, run Step 7b. After the Step 8 job, run Step 8b.
-19. Step 9 is the 200 ns run and takes about 7 h. You can close the browser; the job runs on Arrhenius without Colab.
+### Step 1, connect
+
+7. Run the cells 1.1 to 1.3. They only define the connection.
+8. Run the cell 1.4, `connect()`.
+9. Type your Arrhenius password in the box and press Enter. The password is not stored in the notebook.
+10. Type the verification code from your phone and press Enter.
+11. The cell prints the name of the login node. You are connected, and no more passwords are asked in this session.
+12. Run the cells 1.5 to 1.8. The last one prints the login node and your run folder.
+
+### Steps 2 to 12, run on Arrhenius
+
+13. The figures of the finished runs are already shown in the notebook under Step 13, so you can read them without running anything.
+14. Go down the notebook one cell at a time. Compare the output with the text under the cell.
+15. A `%%gpu` cell waits for a free GPU node. It keeps spinning until the node is free.
+16. The cells 6.4, 7.3, 8.3 and 9.3 submit a job and return at once. Run the cell 10.1 to see the queue. Go on only when the job has left the queue.
+17. After the Step 7 job, run Step 7b. After the Step 8 job, run Step 8b.
+18. Step 9 is the 200 ns run and takes about 7 h. You can close the browser; the job runs on Arrhenius without Colab.
 
 ### Coming back later
 
-20. Colab forgets everything when the session ends. Open your copy from Google Drive.
-21. Run the Setup cell and the three cells of Step 1, and log in again.
-22. Run the first cell of Step 3, which writes `step03_gpu.sh`. Every GPU step needs it.
-23. Continue from the step you had reached: run its two cells. Do not rerun the earlier steps.
+19. Colab forgets everything when the session ends. Open your copy from Google Drive.
+20. Run the Setup cells and the cells of Step 1, and log in again.
+21. Continue from the cell you had reached. Do not rerun the earlier cells.
 
 ### Results
 
-24. After Step 12b, run the `fetch()` cell. It copies the tables into `data`.
-25. Run the Step 13 cells. They draw the figures into `figures`.
-26. Run Step 14, then `fetch()` once more, then Step 14b.
+22. After Step 12b, run the two cells under "Fetch the tables". They copy the tables into `data`.
+23. Run the Step 13 cells. They draw the figures into `figures`.
+24. Run Step 14, then the cell "Fetch" once more, then Step 14b.
 
 ### The second model
 
-27. Change `MODEL` in the Setup cell to the other model.
-28. Run the Setup cell and the two definition cells of Step 1 again; do not run `connect()` again. Then repeat from Step 4.
+25. Change `MODEL` in the Setup cell "Choose the model" to the other model.
+26. Run that cell and the next one, "Write the settings file". Do not run `connect()` again. Then repeat from Step 4.
 
 ### If something fails
 
@@ -88,4 +96,4 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 | --- | --- |
 | `connect()` stops with TIMEOUT | wrong password or code; run the cell again |
 | `Control socket connect ... No such file` | the connection has closed; run `connect()` again |
-| a script is "not found" on the cluster | run the first cell of that step, then the second |
+| `UsageError: Cell magic %%cluster not found` | Colab has restarted; run the Setup cells and the cells of Step 1 again |
