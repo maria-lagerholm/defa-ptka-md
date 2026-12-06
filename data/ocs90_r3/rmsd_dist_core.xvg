@@ -1,0 +1,118 @@
+# This file was created Sun Dec  6 19:58:34 2026
+# Created by:
+#                     :-) GROMACS - gmx cluster, 2026.3 (-:
+# 
+# Executable:   /software/sse2/el9_gh200/easybuild/scripted/software/gromacs/2026.3-gpu/bin/gmx_mpi
+# Data prefix:  /software/sse2/el9_gh200/easybuild/scripted/software/gromacs/2026.3-gpu
+# Working dir:  /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/core_clustering/ocs90_r3/0.15
+# Command line:
+#   gmx_mpi cluster -s /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/ocs90_r3/analysis/protein.tpr -f /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/ocs90_r3/analysis/md_center.xtc -n /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/core_clustering/ocs.ndx -method gromos -cutoff 0.15 -dt 500 -cl clusters.pdb -g cluster.log -clid clust-id.xvg
+# gmx cluster is part of G R O M A C S:
+#
+# God Rules Over Mankind, Animals, Cosmos and Such
+#
+@    title "RMS Distribution"
+@    xaxis  label "RMS (nm)"
+@    yaxis  label "counts"
+@TYPE xy
+         0           0
+0.00231712           0
+0.00463424           0
+0.00695135           0
+0.00926847           0
+ 0.0115856           0
+ 0.0139027           0
+ 0.0162198           0
+ 0.0185369           0
+ 0.0208541           0
+ 0.0231712           0
+ 0.0254883           0
+ 0.0278054           0
+ 0.0301225           0
+ 0.0324397           0
+ 0.0347568           0
+ 0.0370739           0
+  0.039391           0
+ 0.0417081           0
+ 0.0440252           0
+ 0.0463424           0
+ 0.0486595           0
+ 0.0509766           3
+ 0.0532937           7
+ 0.0556108          28
+  0.057928          87
+ 0.0602451         167
+ 0.0625622         282
+ 0.0648793         443
+ 0.0671964         673
+ 0.0695135         907
+ 0.0718307        1074
+ 0.0741478        1332
+ 0.0764649        1625
+  0.078782        1940
+ 0.0810991        2235
+ 0.0834163        2564
+ 0.0857334        2810
+ 0.0880505        3065
+ 0.0903676        3176
+ 0.0926847        3471
+ 0.0950018        3478
+  0.097319        3471
+ 0.0996361        3274
+  0.101953        3258
+   0.10427        3171
+  0.106587        3058
+  0.108905        2906
+  0.111222        2781
+  0.113539        2814
+  0.115856        2554
+  0.118173        2354
+   0.12049        2271
+  0.122807        2056
+  0.125124        1887
+  0.127441        1634
+  0.129759        1490
+  0.132076        1426
+  0.134393        1183
+   0.13671        1037
+  0.139027         955
+  0.141344         838
+  0.143661         723
+  0.145978         609
+  0.148296         609
+  0.150613         567
+   0.15293         510
+  0.155247         432
+  0.157564         382
+  0.159881         321
+  0.162198         287
+  0.164515         259
+  0.166833         233
+   0.16915         215
+  0.171467         201
+  0.173784         178
+  0.176101         143
+  0.178418         103
+  0.180735          94
+  0.183052          71
+  0.185369          77
+  0.187687          61
+  0.190004          59
+  0.192321          50
+  0.194638          37
+  0.196955          32
+  0.199272          36
+  0.201589          26
+  0.203906          31
+  0.206224          17
+  0.208541          14
+  0.210858          11
+  0.213175           4
+  0.215492           6
+  0.217809           3
+  0.220126           5
+  0.222443           3
+   0.22476           4
+  0.227078           1
+  0.229395           0
+  0.231712           1
