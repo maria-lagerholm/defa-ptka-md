@@ -1,11 +1,11 @@
 # Molecular dynamics of iron free DefA
 
-Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated for 200 ns each with GROMACS 2026.3 and CHARMM36m.
+Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m.
 
 | Model | Cys90 | Runs |
 | --- | --- | --- |
-| `ocs90` | oxidised to sulfonic acid | three, in `ocs90`, `ocs90_r2` and `ocs90_r3`, with different starting velocities |
-| `cys90` | unchanged | one |
+| `ocs90` | oxidised to sulfonic acid | five, in `ocs90` and `ocs90_r2` to `ocs90_r5`, with different starting velocities |
+| `cys90` | unchanged | five, in `cys90` and `cys90_r2` to `cys90_r5`, with the same five sets of starting velocities |
 
 ## Contents
 
@@ -13,7 +13,7 @@ Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniP
 | --- | --- |
 | `defa_apo_md.ipynb` | every step as cells with one task in each, namely the cluster commands, run on Arrhenius from the notebook, and the plots |
 | `known_hosts` | the public key of the Arrhenius login node |
-| `data` | the result tables of all four runs |
+| `data` | the result tables of all ten runs |
 | `scripts` | the Python helpers the steps call |
 
 ## How to run

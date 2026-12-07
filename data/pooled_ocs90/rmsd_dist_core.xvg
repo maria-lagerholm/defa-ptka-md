@@ -1,15 +1,15 @@
-# This file was created Sun Dec  6 20:00:08 2026
+# This file was created Mon Dec  7 08:45:54 2026
 # Created by:
 #                     :-) GROMACS - gmx cluster, 2026.3 (-:
 # 
 # Executable:   /software/sse2/el9_gh200/easybuild/scripted/software/gromacs/2026.3-gpu/bin/gmx_mpi
 # Data prefix:  /software/sse2/el9_gh200/easybuild/scripted/software/gromacs/2026.3-gpu
-# Working dir:  /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/core_clustering/pooled_ocs90/0.15
+# Working dir:  /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/five_runs/pooled_ocs90/0.15
 # Command line:
-#   gmx_mpi cluster -s /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/ocs90/analysis/protein.tpr -f /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/core_clustering/pooled_ocs90.xtc -n /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/core_clustering/ocs.ndx -method gromos -cutoff 0.15 -dt 500 -cl clusters.pdb -g cluster.log -clid clust-id.xvg
+#   gmx_mpi cluster -s /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/ocs90/analysis/protein.tpr -f /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/five_runs/pooled_ocs90.xtc -n /nobackup/proj/disk/bykinase-peptides/personal/marlag/defa-ptka/CHARMM36m/five_runs/ocs90.ndx -method gromos -cutoff 0.15 -dt 500 -cl clusters.pdb -g cluster.log -clid clust-id.xvg
 # gmx cluster is part of G R O M A C S:
 #
-# Good ROcking Metal Altar for Chronical Sinners
+# Guyana Rwanda Oman Macau Angola Cameroon Senegal
 #
 @    title "RMS Distribution"
 @    xaxis  label "RMS (nm)"
@@ -29,90 +29,90 @@
  0.0407833           0
  0.0444908           0
  0.0481984           4
-  0.051906          52
- 0.0556136         312
- 0.0593211        1151
- 0.0630287        3165
- 0.0667363        6704
- 0.0704438       11457
- 0.0741514       16397
-  0.077859       21996
- 0.0815665       27197
- 0.0852741       31683
- 0.0889817       34388
- 0.0926893       35217
- 0.0963968       34403
-  0.100104       31966
-  0.103812       29747
-   0.10752       27698
-  0.111227       26124
-  0.114935       24798
-  0.118642       23841
-   0.12235       22678
-  0.126057       21304
-  0.129765       19572
-  0.133473       17697
-   0.13718       15881
-  0.140888       14163
-  0.144595       12579
-  0.148303       11420
-   0.15201       10464
-  0.155718        9632
-  0.159426        8562
-  0.163133        7723
-  0.166841        7235
-  0.170548        6646
-  0.174256        6256
-  0.177963        6039
-  0.181671        5979
-  0.185379        6165
-  0.189086        6297
-  0.192794        6443
-  0.196501        6633
-  0.200209        6731
-  0.203916        6762
-  0.207624        6889
-  0.211332        6748
-  0.215039        6442
-  0.218747        6498
-  0.222454        6454
-  0.226162        6294
-  0.229869        5927
-  0.233577        5704
-  0.237284        5178
-  0.240992        4967
-    0.2447        4315
-  0.248407        3866
-  0.252115        3421
-  0.255822        2840
-   0.25953        2558
-  0.263238        2099
-  0.266945        1815
-  0.270653        1430
-   0.27436        1194
-  0.278068        1010
-  0.281775         809
-  0.285483         673
-  0.289191         509
-  0.292898         365
-  0.296606         313
-  0.300313         259
-  0.304021         173
-  0.307728         156
-  0.311436         118
-  0.315143         103
-  0.318851          85
-  0.322559          63
-  0.326266          33
-  0.329974          28
-  0.333681          22
-  0.337389          24
-  0.341096          16
-  0.344804          17
-  0.348512           7
-  0.352219           6
-  0.355927           4
-  0.359634           1
+  0.051906          67
+ 0.0556136         475
+ 0.0593211        1863
+ 0.0630287        5632
+ 0.0667363       12952
+ 0.0704438       23687
+ 0.0741514       37189
+  0.077859       52737
+ 0.0815665       69874
+ 0.0852741       85163
+ 0.0889817       97818
+ 0.0926893      105608
+ 0.0963968      107849
+  0.100104      105786
+  0.103812      100963
+   0.10752       95292
+  0.111227       88667
+  0.114935       81889
+  0.118642       75292
+   0.12235       68691
+  0.126057       62316
+  0.129765       55764
+  0.133473       50566
+   0.13718       46099
+  0.140888       41625
+  0.144595       38276
+  0.148303       34953
+   0.15201       31878
+  0.155718       29569
+  0.159426       26457
+  0.163133       24213
+  0.166841       22213
+  0.170548       19618
+  0.174256       17940
+  0.177963       16379
+  0.181671       14775
+  0.185379       13991
+  0.189086       13459
+  0.192794       13203
+  0.196501       13147
+  0.200209       12844
+  0.203916       12807
+  0.207624       12580
+  0.211332       12350
+  0.215039       12027
+  0.218747       11896
+  0.222454       11595
+  0.226162       11326
+  0.229869       10769
+  0.233577       10237
+  0.237284        9382
+  0.240992        8935
+    0.2447        8104
+  0.248407        7425
+  0.252115        6492
+  0.255822        5733
+   0.25953        5190
+  0.263238        4428
+  0.266945        3921
+  0.270653        3311
+   0.27436        2848
+  0.278068        2358
+  0.281775        2082
+  0.285483        1739
+  0.289191        1354
+  0.292898        1142
+  0.296606         908
+  0.300313         781
+  0.304021         568
+  0.307728         435
+  0.311436         346
+  0.315143         301
+  0.318851         240
+  0.322559         169
+  0.326266         118
+  0.329974          92
+  0.333681          62
+  0.337389          50
+  0.341096          33
+  0.344804          30
+  0.348512          18
+  0.352219          15
+  0.355927           9
+  0.359634           5
   0.363342           2
   0.367049           2
   0.370757           2
