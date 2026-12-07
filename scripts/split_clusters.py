@@ -1,10 +1,10 @@
-# Write the first three models of a cluster PDB file as separate files, with the chain named B.
+# Write the first model of a cluster PDB file, the centre of the largest cluster, with the chain named B.
 import sys
 
 source = sys.argv[1]
 prefix = sys.argv[2]
 
-KEEP = 3
+KEEP = 1
 CHAIN = "B"
 
 model = 0
