@@ -7,6 +7,8 @@ Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniP
 | `ocs90` | oxidised to sulfonic acid | five, in `ocs90` and `ocs90_r2` to `ocs90_r5`, with different starting velocities |
 | `cys90` | unchanged | five, in `cys90` and `cys90_r2` to `cys90_r5`, with the same five sets of starting velocities |
 
+The two models also differ in the forms of His132 and His136, so a difference between them does not show the oxidation alone. Step 4.4 of the notebook predicts the forms with PROPKA. Step 4.5 prepares a third model, `cys90p`, which is `cys90` with the histidine forms of `ocs90`. Its runs have not been run yet.
+
 ## Units and words
 
 Every unit and special word of this page is explained here once.
@@ -42,6 +44,10 @@ Every unit and special word of this page is explained here once.
 | cutoff | a limit. Two frames closer than the cutoff count as the same shape. |
 | hydrogen bond | a weak bond in which a hydrogen atom sits between two atoms, here a nitrogen and an oxygen. |
 | salt bridge | a hydrogen bond between a positive and a negative group. |
+| contact | two atoms closer than 0.35 nm. A hydrogen bond needs a contact, but a contact does not prove one, because the hydrogen must also point from one atom to the other. The runs measure distances only. |
+| pH | a number that says how acid a solution is. 7 is neutral. |
+| pKa | the pH at which half of the copies of a group carry their extra hydrogen. At a higher pH most copies have lost it. |
+| PROPKA | a program that predicts the pKa of each residue from the structure. |
 | periodic copy | the simulation box repeats in all directions, so the protein has copies of itself as neighbours. It must not touch them. |
 | docking | a calculation that places two proteins against each other to find where they bind. |
 | AlphaFold | a program that predicts the fold of a protein from its sequence. |
