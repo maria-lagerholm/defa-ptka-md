@@ -44,7 +44,7 @@ Every unit and special word of this page is explained here once.
 | cutoff | a limit. Two frames closer than the cutoff count as the same shape. |
 | hydrogen bond | a weak bond in which a hydrogen atom sits between two atoms, here a nitrogen and an oxygen. |
 | salt bridge | a hydrogen bond between a positive and a negative group. |
-| contact | two atoms closer than 0.35 nm. A hydrogen bond needs a contact, but a contact does not prove one, because the hydrogen must also point from one atom to the other. The runs measure distances only. |
+| contact | two atoms closer than 0.35 nm. A hydrogen bond needs a contact, but a contact does not prove one, because the hydrogen must also point from one atom to the other. Cell 12a.6 of the notebook counts hydrogen bonds with the angle included. |
 | pH | a number that says how acid a solution is. 7 is neutral. |
 | pKa | the pH at which half of the copies of a group carry their extra hydrogen. At a higher pH most copies have lost it. |
 | PROPKA | a program that predicts the pKa of each residue from the structure. |
