@@ -1,13 +1,14 @@
 # Molecular dynamics of iron free DefA
 
-Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m.
+Commands and plots for three models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m.
 
-| Model | Cys90 | Runs |
-| --- | --- | --- |
-| `ocs90` | oxidised to sulfonic acid | five, in `ocs90` and `ocs90_r2` to `ocs90_r5`, with different starting velocities |
-| `cys90` | unchanged | five, in `cys90` and `cys90_r2` to `cys90_r5`, with the same five sets of starting velocities |
+| Model | Cys90 | His132 | His136 | Runs of 200 ns |
+| --- | --- | --- | --- | --- |
+| `ocs90` | oxidised to sulfonic acid | HSP | HSE | five, done, in `ocs90` and `ocs90_r2` to `ocs90_r5` |
+| `cys90` | unchanged | HSD | HSD | five, done, with the same five sets of starting velocities |
+| `cys90p` | unchanged | HSP | HSE | five, submitted 7 December 2026, not finished |
 
-The two models also differ in the forms of His132 and His136, so a difference between them does not show the oxidation alone. Step 4.4 of the notebook predicts the forms with PROPKA. Step 4.5 prepares a third model, `cys90p`, which is `cys90` with the histidine forms of `ocs90`. Its runs have not been run yet.
+`ocs90` against `cys90` mixes the oxidation with the histidine forms. `ocs90` against `cys90p` shows the oxidation alone. Step 4.4 of the notebook gives the evidence for the forms, and Step 15 lists the results and the open points.
 
 ## Units and words
 
