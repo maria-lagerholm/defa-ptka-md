@@ -7,6 +7,45 @@ Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniP
 | `ocs90` | oxidised to sulfonic acid | five, in `ocs90` and `ocs90_r2` to `ocs90_r5`, with different starting velocities |
 | `cys90` | unchanged | five, in `cys90` and `cys90_r2` to `cys90_r5`, with the same five sets of starting velocities |
 
+## Units and words
+
+Every unit and special word of this page is explained here once.
+
+| Unit | Meaning |
+| --- | --- |
+| nm | nanometre, a length. One nm is a millionth of a millimetre. Distances between atoms are given in nm. |
+| A or Å | ångström, a length. 1 A is 0.1 nm. Structure files and docking programs use it. |
+| Å² | square ångström, an area. A square with sides of 1 A. |
+| ns | nanosecond, a time. One ns is a billionth of a second. |
+| ps | picosecond, a time. 1000 ps make 1 ns. |
+| K | kelvin, a temperature. 310.15 K is 37 °C, the temperature of the body. |
+
+| Word | Meaning |
+| --- | --- |
+| residue | one amino acid in the protein chain. DefA has 160, numbered 1 to 160. Cys90 is the cysteine at position 90. |
+| backbone | the chain of atoms that runs through all residues and gives the protein its fold. |
+| side chain | the group of atoms that hangs off the backbone and differs between the amino acids. |
+| simulation, run | a calculation that moves all atoms step by step and so shows how the protein moves in water. |
+| frame | the positions of all atoms at one moment of a run, like one picture of a film. |
+| trajectory | all frames of one run in order, the film itself. |
+| seed | a number that picks the random starting speeds of the atoms. |
+| GROMACS | the program that runs the simulation. |
+| CHARMM36m | the force field, a table of rules that says how strongly atoms attract and repel each other. |
+| NVT, NPT | two short warm up stages. In NVT the temperature is set. In NPT the pressure is set as well. |
+| RMSD | root mean square deviation. One number that says how far a shape lies from another shape, as an average over the atoms. 0 means identical. |
+| RMSF | root mean square fluctuation. For each residue, how far it moves around its mean position during a run. |
+| radius of gyration | a measure of the size of the protein. It grows when the protein opens up. |
+| core | the rigid part of DefA, residues 5 to 62 and 68 to 150. |
+| tail | the last ten residues, 151 to 160, which move freely. |
+| cluster | a group of frames with nearly the same shape. |
+| centre | the frame in the middle of a cluster. It stands for the whole cluster. |
+| cutoff | a limit. Two frames closer than the cutoff count as the same shape. |
+| hydrogen bond | a weak bond in which a hydrogen atom sits between two atoms, here a nitrogen and an oxygen. |
+| salt bridge | a hydrogen bond between a positive and a negative group. |
+| periodic copy | the simulation box repeats in all directions, so the protein has copies of itself as neighbours. It must not touch them. |
+| docking | a calculation that places two proteins against each other to find where they bind. |
+| AlphaFold | a program that predicts the fold of a protein from its sequence. |
+
 ## Contents
 
 | Path | What it holds |
