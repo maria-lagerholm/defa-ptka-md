@@ -5,9 +5,9 @@ Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniP
 | Model | Cys90 | His132 | His136 | Runs of 200 ns |
 | --- | --- | --- | --- | --- |
 | `ocs90` | oxidised to sulfonic acid | HSP | HSE | five, done, in `ocs90` and `ocs90_r2` to `ocs90_r5` |
-| `cys90p` | unchanged | HSP | HSE | five, done, with the same five sets of starting velocities |
+| `cys90p` | unchanged | HSP | HSE | five, done, with the same five seed values as `ocs90` |
 
-The two models differ only in the oxidation of Cys90, so a difference between them is an effect of the oxidation. Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
+The two models differ only in the oxidation of Cys90. A difference that all five runs show is read as an effect of the oxidation, for the histidine forms chosen and the 200 ns sampled. Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
 
 ## Units and words
 
@@ -115,7 +115,7 @@ Every cell does one task. The text above a cell says what it does. The text belo
 14. Go down the notebook one cell at a time. Compare the output with the text under the cell.
 15. A `%%gpu` cell waits for a free GPU node. It keeps spinning until the node is free.
 16. The cells 6.4, 7.3, 8.3 and 9.3 submit a job and return at once. Run the cell 10.1 to see the queue. Go on only when the job has left the queue.
-17. After the Step 7 job, run Step 7b. After the Step 8 job, run Step 8b.
+17. After the Step 7 job, run the check 7.4 and then Step 7b. After the Step 8 job, run the check 8.4 and then Step 8b. A check that fails stops with an error.
 18. Step 9 is the 200 ns run and takes about 7 h. You can close the browser; the job runs on Arrhenius without Colab.
 
 ### Coming back later
