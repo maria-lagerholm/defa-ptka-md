@@ -1,14 +1,15 @@
 # Molecular dynamics of iron free DefA
 
-Commands and plots for iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m. The shape that comes out is docked to the kinase PtkA in the [docking repository](https://github.com/maria-lagerholm/defa-ptka-docking), to find the place a synthetic inhibitor of PtkA would have to occupy.
+Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m. The shapes that come out are docked to the kinase PtkA in the [docking repository](https://github.com/maria-lagerholm/defa-ptka-docking), to find the place a synthetic inhibitor of PtkA would have to occupy.
+
+Under oxidative stress a cell holds two forms of the iron free enzyme. [Rajagopalan and Pei (1998)](https://doi.org/10.1074/jbc.273.35.22305) show that oxygen oxidises the bound Fe2+ to Fe3+, which then leaves, and that Cys90 is oxidised to a sulfonic acid in part of the protein, never in more than half of a sample. One model stands for each form.
 
 | Model | Cys90 | His132 | His136 | Runs of 200 ns |
 | --- | --- | --- | --- | --- |
-| `cys90p` | unchanged | HSP | HSE | five, done, in `cys90p` and `cys90p_r2` to `cys90p_r5` |
+| `ocs90` | oxidised to sulfonic acid | HSP | HSE | five, done, in `ocs90` and `ocs90_r2` to `ocs90_r5` |
+| `cys90p` | unchanged | HSP | HSE | five, done, with the same five seed values as `ocs90` |
 
-Under oxidative stress a cell holds two forms of the iron free enzyme. [Rajagopalan and Pei (1998)](https://doi.org/10.1074/jbc.273.35.22305) show that oxygen oxidises the bound Fe2+ to Fe3+, which then leaves, and that Cys90 is oxidised to a sulfonic acid in part of the protein, never in more than half of a sample. The notebook runs the majority form, `cys90p`. The oxidised form, `ocs90`, was run five times with the same seeds; its files stay on the cluster, Step 15 of the notebook reports its numbers beside those of `cys90p`, and its shape is docked beside the other. A third model, `cys90`, carried the histidine forms of the iron bound enzyme and was dropped.
-
-Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
+The two models differ only in the oxidation of Cys90. A difference that all five runs show is read as an effect of the oxidation, for the histidine forms chosen and the 200 ns sampled. Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
 
 ## Units and words
 
@@ -68,7 +69,7 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 | `ROOT` | your run folder, such as `/nobackup/proj/disk/your_project/defa-ptka` |
 
    Secrets are stored in your Google account. They are not part of the notebook, and nobody else sees them.
-6. Run the four Setup cells, one at a time, with the play button or Shift+Enter. In the cell "Choose the run", leave `MODEL` as `cys90p` for the first run, or set it to a repeat such as `cys90p_r2`. The last cell prints the settings.
+6. Run the four Setup cells, one at a time, with the play button or Shift+Enter. In the cell "Choose the model", leave `MODEL` as `ocs90`, or change it to `cys90p`. The last cell prints the settings.
 
 ### How the notebook is built
 
@@ -110,7 +111,7 @@ Every cell does one task. The text above a cell says what it does. The text belo
 23. Run the Step 13 cells. They draw the figures into `figures`.
 24. Run Step 14 and then Step 14b. The cell 14.6 copies the cluster tables into `data`.
 
-### A repeat run
+### The second model
 
-25. Change `MODEL` in the Setup cell "Choose the run" to a repeat, such as `cys90p_r2`, after making its folder as cell 9.4 describes.
-26. Run that cell and the next one, "Write the settings file". Do not run `connect()` again. Then repeat from Step 7.
+25. Change `MODEL` in the Setup cell "Choose the model" to the other model.
+26. Run that cell and the next one, "Write the settings file". Do not run `connect()` again. Then repeat from Step 4.
