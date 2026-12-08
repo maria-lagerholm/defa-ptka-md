@@ -1,13 +1,14 @@
 # Molecular dynamics of iron free DefA
 
-Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m.
+Commands and plots for iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m. The shape that comes out is docked to the kinase PtkA in the [docking repository](https://github.com/maria-lagerholm/defa-ptka-docking), to find the place a synthetic inhibitor of PtkA would have to occupy.
 
 | Model | Cys90 | His132 | His136 | Runs of 200 ns |
 | --- | --- | --- | --- | --- |
-| `ocs90` | oxidised to sulfonic acid | HSP | HSE | five, done, in `ocs90` and `ocs90_r2` to `ocs90_r5` |
-| `cys90p` | unchanged | HSP | HSE | five, done, with the same five seed values as `ocs90` |
+| `cys90p` | unchanged | HSP | HSE | five, done, in `cys90p` and `cys90p_r2` to `cys90p_r5` |
 
-The two models differ only in the oxidation of Cys90. A difference that all five runs show is read as an effect of the oxidation, for the histidine forms chosen and the 200 ns sampled. Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
+The iron is taken away and nothing else is touched, because that is the state the experiments define. [Rajagopalan and Pei (1998)](https://doi.org/10.1074/jbc.273.35.22305) show that oxygen oxidises the bound Fe2+ to Fe3+, which then leaves. The oxidation of Cys90 that they also report is left out of the model, since the residue was never confirmed, it never reached more than half of any sample, and the authors judge it "may only be a consequence rather than the cause of deformylase inactivation". A model with the oxidised cysteine, `ocs90`, and an earlier one with other histidine forms, `cys90`, were each run five times and stay on the cluster. Nothing here uses them.
+
+Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
 
 ## Units and words
 
@@ -67,7 +68,7 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 | `ROOT` | your run folder, such as `/nobackup/proj/disk/your_project/defa-ptka` |
 
    Secrets are stored in your Google account. They are not part of the notebook, and nobody else sees them.
-6. Run the four Setup cells, one at a time, with the play button or Shift+Enter. In the cell "Choose the model", leave `MODEL` as `ocs90`, or change it to `cys90p`. The last cell prints the settings.
+6. Run the four Setup cells, one at a time, with the play button or Shift+Enter. In the cell "Choose the run", leave `MODEL` as `cys90p` for the first run, or set it to a repeat such as `cys90p_r2`. The last cell prints the settings.
 
 ### How the notebook is built
 
@@ -109,7 +110,7 @@ Every cell does one task. The text above a cell says what it does. The text belo
 23. Run the Step 13 cells. They draw the figures into `figures`.
 24. Run Step 14 and then Step 14b. The cell 14.6 copies the cluster tables into `data`.
 
-### The second model
+### A repeat run
 
-25. Change `MODEL` in the Setup cell "Choose the model" to the other model.
-26. Run that cell and the next one, "Write the settings file". Do not run `connect()` again. Then repeat from Step 4.
+25. Change `MODEL` in the Setup cell "Choose the run" to a repeat, such as `cys90p_r2`, after making its folder as cell 9.4 describes.
+26. Run that cell and the next one, "Write the settings file". Do not run `connect()` again. Then repeat from Step 7.
