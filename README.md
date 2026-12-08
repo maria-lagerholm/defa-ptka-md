@@ -6,7 +6,7 @@ Commands and plots for three models of iron free DefA of *Bacillus subtilis* (Un
 | --- | --- | --- | --- | --- |
 | `ocs90` | oxidised to sulfonic acid | HSP | HSE | five, done, in `ocs90` and `ocs90_r2` to `ocs90_r5` |
 | `cys90` | unchanged | HSD | HSD | five, done, with the same five sets of starting velocities |
-| `cys90p` | unchanged | HSP | HSE | five, submitted 7 December 2026, not finished |
+| `cys90p` | unchanged | HSP | HSE | five, done, with the same five sets of starting velocities |
 
 `ocs90` against `cys90` mixes the oxidation with the histidine forms. `ocs90` against `cys90p` shows the oxidation alone. Step 4.4 of the notebook gives the evidence for the forms, and Step 15 lists the results and the open points.
 
@@ -59,7 +59,7 @@ Every unit and special word of this page is explained here once.
 | --- | --- |
 | `defa_apo_md.ipynb` | every step as cells with one task in each, namely the cluster commands, run on Arrhenius from the notebook, and the plots |
 | `known_hosts` | the public key of the Arrhenius login node |
-| `data` | the result tables of all ten runs |
+| `data` | the result tables of all fifteen runs |
 | `scripts` | the Python helpers the steps call |
 
 ## How to run
