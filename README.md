@@ -1,14 +1,13 @@
 # Molecular dynamics of iron free DefA
 
-Commands and plots for three models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m.
+Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m.
 
 | Model | Cys90 | His132 | His136 | Runs of 200 ns |
 | --- | --- | --- | --- | --- |
 | `ocs90` | oxidised to sulfonic acid | HSP | HSE | five, done, in `ocs90` and `ocs90_r2` to `ocs90_r5` |
-| `cys90` | unchanged | HSD | HSD | five, done, with the same five sets of starting velocities |
 | `cys90p` | unchanged | HSP | HSE | five, done, with the same five sets of starting velocities |
 
-`ocs90` against `cys90` mixes the oxidation with the histidine forms. `ocs90` against `cys90p` shows the oxidation alone. Step 4.4 of the notebook gives the evidence for the forms, and Step 15 lists the results and the open points.
+The two models differ only in the oxidation of Cys90, so a difference between them is an effect of the oxidation. Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
 
 ## Units and words
 
@@ -59,7 +58,7 @@ Every unit and special word of this page is explained here once.
 | --- | --- |
 | `defa_apo_md.ipynb` | every step as cells with one task in each, namely the cluster commands, run on Arrhenius from the notebook, and the plots |
 | `known_hosts` | the public key of the Arrhenius login node |
-| `data` | the result tables of all fifteen runs |
+| `data` | the result tables of all ten runs |
 | `scripts` | the Python helpers the steps call |
 
 ## How to run
@@ -89,7 +88,7 @@ The notebook runs in Google Colab and drives the cluster Arrhenius over one SSH 
 | `ROOT` | your run folder, such as `/nobackup/proj/disk/your_project/defa-ptka` |
 
    Secrets are stored in your Google account. They are not part of the notebook, and nobody else sees them.
-6. Run the four Setup cells, one at a time, with the play button or Shift+Enter. In the cell "Choose the model", leave `MODEL` as `ocs90`, or change it to `cys90`. The last cell prints the settings.
+6. Run the four Setup cells, one at a time, with the play button or Shift+Enter. In the cell "Choose the model", leave `MODEL` as `ocs90`, or change it to `cys90p`. The last cell prints the settings.
 
 ### How the notebook is built
 
