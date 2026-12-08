@@ -6,7 +6,7 @@ Commands and plots for iron free DefA of *Bacillus subtilis* (UniProt P94462), s
 | --- | --- | --- | --- | --- |
 | `cys90p` | unchanged | HSP | HSE | five, done, in `cys90p` and `cys90p_r2` to `cys90p_r5` |
 
-The iron is taken away and nothing else is touched, because that is the state the experiments define. [Rajagopalan and Pei (1998)](https://doi.org/10.1074/jbc.273.35.22305) show that oxygen oxidises the bound Fe2+ to Fe3+, which then leaves. The oxidation of Cys90 that they also report is left out of the model, since the residue was never confirmed, it never reached more than half of any sample, and the authors judge it "may only be a consequence rather than the cause of deformylase inactivation". A model with the oxidised cysteine, `ocs90`, and an earlier one with other histidine forms, `cys90`, were each run five times and stay on the cluster. Nothing here uses them.
+Under oxidative stress a cell holds two forms of the iron free enzyme. [Rajagopalan and Pei (1998)](https://doi.org/10.1074/jbc.273.35.22305) show that oxygen oxidises the bound Fe2+ to Fe3+, which then leaves, and that Cys90 is oxidised to a sulfonic acid in part of the protein, never in more than half of a sample. The notebook runs the majority form, `cys90p`. The oxidised form, `ocs90`, was run five times with the same seeds; its files stay on the cluster, Step 15 of the notebook reports its numbers beside those of `cys90p`, and its shape is docked beside the other. A third model, `cys90`, carried the histidine forms of the iron bound enzyme and was dropped.
 
 Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
 
