@@ -7,7 +7,7 @@ Two candidate chemical states of the iron free enzyme are simulated, one model e
 | Model | Cys90 | His132 | His136 | Runs of 200 ns |
 | --- | --- | --- | --- | --- |
 | `ocs90` | oxidised to sulfonic acid | HSP | HSE | five, done, in `ocs90` and `ocs90_r2` to `ocs90_r5` |
-| `cys90p` | unchanged | HSP | HSE | five, done, with the same five seed values as `ocs90` |
+| `cys90p` | unchanged | HSP | HSE | five, done, in `cys90p` and `cys90p_r2` to `cys90p_r5` |
 
 The two models differ only in the oxidation of Cys90. A difference that all five runs show is read as an effect of the oxidation, for the histidine forms chosen and the 200 ns sampled. Step 4.4 of the notebook gives the evidence for the histidine forms, and Step 15 lists the results and the open points.
 
