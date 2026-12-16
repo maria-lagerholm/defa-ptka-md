@@ -1,6 +1,6 @@
 # Molecular dynamics of iron free DefA
 
-Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m. The shapes that come out are docked to the kinase PtkA in the [docking repository](https://github.com/maria-lagerholm/defa-ptka-docking), to find the place a synthetic inhibitor of PtkA would have to occupy.
+Commands and plots for two models of iron free DefA of *Bacillus subtilis* (UniProt P94462), simulated five times for 200 ns each with GROMACS 2026.3 and CHARMM36m. The shapes that come out are docked to the kinase PtkA in the [docking repository](https://github.com/maria-lagerholm/defa-ptka-docking), to find the place DefA occupies on PtkA. The aim is to stop DefA inhibiting the kinase, not to inhibit the kinase, so that place is what a designed molecule must cover while leaving the ATP pocket and the TkmA activator site clear.
 
 Two candidate chemical states of the iron free enzyme are simulated, one model each. [Rajagopalan and Pei (1998)](https://doi.org/10.1074/jbc.273.35.22305) show that oxygen oxidises the bound Fe2+ to Fe3+, which then leaves, and that Cys90 is oxidised to a sulfonic acid in part of the protein, never in more than half of a sample. That work used purified *Escherichia coli* deformylase in a test tube. How much of either state a living *B. subtilis* cell holds has not been measured, so neither is treated as the majority here.
 
